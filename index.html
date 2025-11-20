@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Password Generator</h1>
+
+    <!-- Champ qui affiche le mot de passe généré -->
+    <input id="passwordField" type="text" readonly aria-label="Generated password" />
+
+    <!-- Bouton qui déclenche la génération -->
+    <button id="generateBtn">Générer</button>
+
+    <!-- Optionnel: petite zone d'infos -->
+    <p class="info">Le mot de passe généré contient 20 caractères (lettres, chiffres, caractères spéciaux).</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
